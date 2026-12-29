@@ -1,0 +1,7 @@
+{
+  "input_csv": "data/input/sample.csv",
+  "input_json": "data/input/sample.json",
+  "output_csv": "data/output/cleaned_data.csv",
+  "output_json": "data/output/cleaned_data.json",
+  "log_file": "logs/pipeline.log"
+}
